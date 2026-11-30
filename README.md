@@ -1,4 +1,4 @@
-# MAP1LC3A spatial expression in PDAC Visium slices
+# MET spatial expression in PDAC Visium slices
 
 Visualizes and quantifies the spatial expression of **MET** across five treatment-naïve PDAC Visium samples from GEO series [GSE274103](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE274103).
 
