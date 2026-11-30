@@ -1,6 +1,6 @@
 # MAP1LC3A spatial expression in PDAC Visium slices
 
-Visualizes and quantifies the spatial expression of **MAP1LC3A** across five treatment-naïve PDAC Visium samples from GEO series [GSE274103](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE274103).
+Visualizes and quantifies the spatial expression of **MET** across five treatment-naïve PDAC Visium samples from GEO series [GSE274103](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE274103).
 
 ## Dataset
 
@@ -55,22 +55,22 @@ data/
 Edit the paths and gene at the top of the script if needed, then run:
 
 ```r
-source("analyze_MAP1LC3A.R")
+source("analyze_MET.R")
 ```
 
 or
 
 ```bash
-Rscript analyze_MAP1LC3A.R
+Rscript analyze_MET.R
 ```
 
 ### Outputs
 
 All results are written to the `results/` folder:
 
-- `MAP1LC3A_5slices.png` / `.pdf` — combined spatial plots with a shared color scale
-- Individual slice plots (`MAP1LC3A_PDAC1.png`, …)
-- `MAP1LC3A_summary.csv` — mean expression and percentage of expressing spots per slice
+- `MET_5slices.png` / `.pdf` — combined spatial plots with a shared color scale
+- Individual slice plots (`MET_PDAC1.png`, …)
+- `MET_summary.csv` — mean expression and percentage of expressing spots per slice
 - `PDAC_slices_SCT.RDS` — list of SCTransformed Seurat objects
 - `sessionInfo.txt`
 
