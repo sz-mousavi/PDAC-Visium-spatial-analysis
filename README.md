@@ -66,13 +66,13 @@ data/
 Edit the paths and gene at the top of the script if needed, then run:
 
 ```r
-source("analyze_MET.R")
+source("visium_GSE274103_MET.R")
 ```
 
 or
 
 ```bash
-Rscript analyze_MET.R
+Rscript visium_GSE274103_MET.R
 ```
 
 ### Outputs
